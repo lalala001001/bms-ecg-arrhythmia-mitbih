@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments (installed locally in this sandbox)
+.venv/
+.pylibs/
+venv/
+
+# Downloaded dataset (re-download with: python -m bms_ecg download)
+data/mitdb/*
+!data/mitdb/.gitkeep
+
+# Intermediate caches
+results/cache/
+*.npz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

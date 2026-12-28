@@ -1,0 +1,144 @@
+feature,group
+rr_pre,RR interval
+rr_post,RR interval
+rr_ratio,RR interval
+rr_diff,RR interval
+rr_local_median,RR interval
+rr_local_std_ratio,RR interval
+rr_pre_norm,RR interval
+rr_post_norm,RR interval
+L0_r_amp,morphology
+L0_q_amp,morphology
+L0_s_amp,morphology
+L0_qrs_area,morphology
+L0_qrs_energy,morphology
+L0_max_slope,morphology
+L0_min_slope,morphology
+L0_st_level,morphology
+L0_t_amp,morphology
+L0_p_amp,morphology
+L0_zero_crossings,morphology
+L0_skew,morphology
+L0_kurtosis,morphology
+L1_r_amp,morphology
+L1_q_amp,morphology
+L1_s_amp,morphology
+L1_qrs_area,morphology
+L1_qrs_energy,morphology
+L1_max_slope,morphology
+L1_min_slope,morphology
+L1_st_level,morphology
+L1_t_amp,morphology
+L1_p_amp,morphology
+L1_zero_crossings,morphology
+L1_skew,morphology
+L1_kurtosis,morphology
+qrs_width_ms,QRS width
+tpl_L0_00,beat template
+tpl_L0_01,beat template
+tpl_L0_02,beat template
+tpl_L0_03,beat template
+tpl_L0_04,beat template
+tpl_L0_05,beat template
+tpl_L0_06,beat template
+tpl_L0_07,beat template
+tpl_L0_08,beat template
+tpl_L0_09,beat template
+tpl_L0_10,beat template
+tpl_L0_11,beat template
+tpl_L0_12,beat template
+tpl_L0_13,beat template
+tpl_L0_14,beat template
+tpl_L0_15,beat template
+tpl_L0_16,beat template
+tpl_L0_17,beat template
+tpl_L0_18,beat template
+tpl_L0_19,beat template
+tpl_L0_20,beat template
+tpl_L0_21,beat template
+tpl_L0_22,beat template
+tpl_L0_23,beat template
+tpl_L0_24,beat template
+tpl_L0_25,beat template
+tpl_L0_26,beat template
+tpl_L0_27,beat template
+tpl_L0_28,beat template
+tpl_L0_29,beat template
+tpl_L0_30,beat template
+tpl_L0_31,beat template
+tpl_L0_32,beat template
+tpl_L0_33,beat template
+tpl_L0_34,beat template
+tpl_L0_35,beat template
+tpl_L0_36,beat template
+tpl_L0_37,beat template
+tpl_L0_38,beat template
+tpl_L0_39,beat template
+tpl_L0_40,beat template
+tpl_L0_41,beat template
+tpl_L0_42,beat template
+tpl_L0_43,beat template
+tpl_L0_44,beat template
+tpl_L0_45,beat template
+tpl_L0_46,beat template
+tpl_L0_47,beat template
+tpl_L1_00,beat template
+tpl_L1_01,beat template
+tpl_L1_02,beat template
+tpl_L1_03,beat template
+tpl_L1_04,beat template
+tpl_L1_05,beat template
+tpl_L1_06,beat template
+tpl_L1_07,beat template
+tpl_L1_08,beat template
+tpl_L1_09,beat template
+tpl_L1_10,beat template
+tpl_L1_11,beat template
+tpl_L1_12,beat template
+tpl_L1_13,beat template
+tpl_L1_14,beat template
+tpl_L1_15,beat template
+tpl_L1_16,beat template
+tpl_L1_17,beat template
+tpl_L1_18,beat template
+tpl_L1_19,beat template
+tpl_L1_20,beat template
+tpl_L1_21,beat template
+tpl_L1_22,beat template
+tpl_L1_23,beat template
+tpl_L1_24,beat template
+tpl_L1_25,beat template
+tpl_L1_26,beat template
+tpl_L1_27,beat template
+tpl_L1_28,beat template
+tpl_L1_29,beat template
+tpl_L1_30,beat template
+tpl_L1_31,beat template
+tpl_L1_32,beat template
+tpl_L1_33,beat template
+tpl_L1_34,beat template
+tpl_L1_35,beat template
+tpl_L1_36,beat template
+tpl_L1_37,beat template
+tpl_L1_38,beat template
+tpl_L1_39,beat template
+tpl_L1_40,beat template
+tpl_L1_41,beat template
+tpl_L1_42,beat template
+tpl_L1_43,beat template
+tpl_L1_44,beat template
+tpl_L1_45,beat template
+tpl_L1_46,beat template
+tpl_L1_47,beat template
+spec_rel_0.5_4Hz,spectral
+spec_rel_4_8Hz,spectral
+spec_rel_8_13Hz,spectral
+spec_rel_13_30Hz,spectral
+spec_rel_30_45Hz,spectral
+spec_centroid_hz,spectral
+spec_entropy,spectral
+wav_A4_rel,wavelet
+wav_D3_rel,wavelet
+wav_D2_rel,wavelet
+wav_D1_rel,wavelet
+wav_D0_rel,wavelet

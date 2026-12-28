@@ -1,0 +1,17 @@
+{
+  "n_train": 50296,
+  "n_test": 50062,
+  "train_class_counts": [
+    45286,
+    885,
+    3713,
+    412
+  ],
+  "test_class_counts": [
+    44702,
+    1813,
+    3165,
+    382
+  ],
+  "n_features": 143
+}

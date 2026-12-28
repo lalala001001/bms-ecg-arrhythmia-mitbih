@@ -1,0 +1,14 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+lightgbm>=4.0
+wfdb>=4.1
+PyWavelets>=1.5
+requests>=2.31
+tqdm>=4.66
+reportlab>=4.0
+markdown>=3.5
+pypdf>=4.0
